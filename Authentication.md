@@ -1,5 +1,3 @@
-# Authentication
-
 Securing the access to Flower server is important if it runs in an untrusted environment. Below, we outline various forms of authentication available in Flower.
 
 ## HTTP Basic Authentication
