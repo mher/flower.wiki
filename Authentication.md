@@ -8,7 +8,7 @@ The `--basic_auth` option accepts a username and password separated by colon (`u
 If configured, any client trying to access this Flower instance will be prompted to provide the credentials
 specified in this argument:
 
-`celery flower --basic_auth=user:password`
+`$ celery flower --basic_auth=user:password`
 
 ## Google OpenID
 
@@ -16,8 +16,8 @@ Flower also supports Google OpenID. This way you can authenticate any user with 
 
 Grant access to Google accounts with email `me@gmail.com` and `you@gmail.com`:
 
-`celery flower --auth="me@gmail.com|you@gmail.com"`
+`$ celery flower --auth="me@gmail.com|you@gmail.com"`
 
 Grant access to all Google accounts having a domain of `example.com`:
  
-`celery flower --auth=.*@example\.com`
+`$ celery flower --auth=.*@example\.com`
