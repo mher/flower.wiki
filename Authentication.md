@@ -2,23 +2,22 @@ Protecting your Flower instance from unwarranted access is important if it runs 
 
 ## HTTP Basic Authentication
 
-Securing Flower with Basic Authentications is very simple:
-
-`celery flower --basic_auth=user:password`
+Securing Flower with Basic Authentication is easy.
 
 The `--basic_auth` option accepts a username and password separated by colon (`user:password`).
 If configured, any client trying to access this Flower instance will be prompted to provide the credentials
-specified in this argument.
+specified in this argument:
+
+`celery flower --basic_auth=user:password`
 
 ## Google OpenID
 
 Flower also supports Google OpenID. This way you can authenticate any user with a Google account. Google OpenID authentication is enabled using the --auth option, which accepts a group of emails in the form of a regular expression.
 
+Grant access to Google accounts with email `me@gmail.com` and `you@gmail.com`:
+
 `celery flower --auth="me@gmail.com|you@gmail.com"`
 
-Grants access to users `me@gmail.com` and `you@gmail.com`.
-
-`celery flower --auth=.*@example\.com`
-
-Grants access to all accounts in the `example.com` domain
+Grant access to all Google accounts having a domain of `example.com`:
  
+`celery flower --auth=.*@example\.com`
