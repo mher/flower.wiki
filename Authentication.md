@@ -20,4 +20,4 @@ Grant access to Google accounts with email `me@gmail.com` and `you@gmail.com`:
 
 Grant access to all Google accounts having a domain of `example.com`:
  
-`$ celery flower --auth=.*@example\.com`
+`$ celery flower --auth=".*@example\.com"`
